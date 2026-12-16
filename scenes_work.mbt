@@ -713,7 +713,7 @@ pub fn view_note(
             testid="note-replace-btn",
           ),
         ]),
-        @components.code_view(
+        @editor.code_view(
           st.doc,
           language="markdown",
           viewport_height=160.0,
@@ -721,7 +721,7 @@ pub fn view_note(
       ])
     } else {
       @view.scroll(class="flex-1", [
-        @components.markdown_document(st.doc, id="note-markdown"),
+        @editor.markdown_document(st.doc, id="note-markdown"),
       ])
     }
     @view.vstack(

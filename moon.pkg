@@ -1,6 +1,7 @@
 import {
   "opraying/verx" @view,
   "opraying/verx/ui" @components,
+  "opraying/verx/widgets/editor",
   "opraying/verx/navigation/router",
   "opraying/verx/effect_ui",
   "opraying/verx/theme",

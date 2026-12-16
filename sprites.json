@@ -1,0 +1,164 @@
+{
+  "scenes/gallery/tile-00.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-01.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-02.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-03.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-04.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-05.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-06.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-07.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-08.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-09.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-10.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-11.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-12.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-13.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-14.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-15.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-16.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-17.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-18.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-19.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-20.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-21.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-22.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/tile-23.png": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 4
+  },
+  "scenes/gallery/spinner-atlas.svg": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 3
+  },
+  "scenes/hero/spinner-atlas.svg": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 3
+  },
+  "scenes/library/spinner-atlas.svg": {
+    "cols": 4,
+    "rows": 2,
+    "frames": 8,
+    "step": 3
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "covers/launcher-bg.png": {
+    "linear": true
+  },
+  "covers/cover-chrome-main.png": {
+    "linear": true
+  },
+  "covers/refl-chrome-main.png": {
+    "linear": true
+  },
+  "covers/cover-cursor-main.png": {
+    "linear": true
+  },
+  "covers/refl-cursor-main.png": {
+    "linear": true
+  },
+  "covers/cover-zoomlab-main.png": {
+    "linear": true
+  },
+  "covers/refl-zoomlab-main.png": {
+    "linear": true
+  }
+}

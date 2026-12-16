@@ -1,0 +1,21 @@
+// Holt declarative project manifest (`example-pocket-workbench`, standalone example)
+{
+  "name": "example-pocket-workbench",
+  "id": "dev.verx.example.pocket-workbench",
+  "title": "Verx: Pocket Workbench",
+  "version": "0.1.0",
+  "entry": "main.mbt",
+  "output": "example-pocket-workbench-main",
+  "platforms": [
+    "macos",
+    "ios",
+    "web"
+  ],
+  "window": [
+    1180,
+    760
+  ],
+  "chrome": {
+    "windowChrome": "macos"
+  }
+}

@@ -1,0 +1,537 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "opraying/example-pocket-workbench"
+
+import {
+  "opraying/holt/NavRouter",
+  "opraying/holt/StyleTheme",
+  "opraying/ui-kit/UiKitBehaviors",
+  "opraying/ui/Ui",
+}
+
+// Values
+pub fn all_categories() -> Array[SceneCategory]
+
+pub fn app() -> @Ui.ViewNode[Unit, @Ui.NoEnv]
+
+pub fn cafe_fmt_cents(Int32) -> String
+
+pub fn cafe_total_cents(CafeState) -> Int32
+
+pub fn catalog_by_category() -> Array[(SceneCategory, Array[SceneEntry])]
+
+pub fn catalog_entries() -> Array[SceneEntry]
+
+pub fn catalog_entry(String) -> SceneEntry?
+
+pub fn category_name(SceneCategory) -> String
+
+pub fn count_in_category(SceneCategory?) -> Int32
+
+pub fn default_notices() -> Array[NoticeItem]
+
+pub fn filter_entries(SceneCategory?, String) -> Array[SceneEntry]
+
+pub fn format_nano_time(Int32) -> String
+
+pub fn initial_cafe_state() -> CafeState
+
+pub fn initial_cards_state() -> CardsState
+
+pub fn initial_gallery_state() -> GalleryState
+
+pub fn initial_hero_state() -> HeroState
+
+pub fn initial_im_state() -> ImState
+
+pub fn initial_ipod_nano_state() -> IpodNanoState
+
+pub fn initial_kit_state() -> KitSceneState
+
+pub fn initial_launcher_state() -> LauncherState
+
+pub fn initial_library_state() -> LibraryState
+
+pub fn initial_motions_state() -> MotionsState
+
+pub fn initial_music_state() -> MusicState
+
+pub fn initial_note_state() -> NoteState
+
+pub fn initial_notifications_state() -> NotificationsState
+
+pub fn initial_settings_state() -> SettingsState
+
+pub fn initial_stats_state() -> StatsState
+
+pub fn initial_tasks_state() -> TasksState
+
+pub fn initial_workbench_model() -> WorkbenchModel
+
+pub fn make_workbench_router() -> @NavRouter.Router[WorkbenchRoute]
+
+pub fn neighbor_scene(String, Int32) -> SceneEntry?
+
+pub fn note_count_matches(String, String) -> Int32
+
+pub fn tasks_remaining(Array[TodoItem]) -> Int32
+
+pub fn update_cafe(RichSceneMsg, CafeState) -> CafeState
+
+pub fn update_cards(CoreSceneMsg, CardsState) -> CardsState
+
+pub fn update_gallery(RichSceneMsg, GalleryState) -> GalleryState
+
+pub fn update_hero(CoreSceneMsg, HeroState) -> HeroState
+
+pub fn update_im(RichSceneMsg, ImState) -> ImState
+
+pub fn update_ipod_nano(RichSceneMsg, IpodNanoState) -> IpodNanoState
+
+pub fn update_kit_scene(CoreSceneMsg, KitSceneState) -> KitSceneState
+
+pub fn update_launcher(CoreSceneMsg, LauncherState) -> LauncherState
+
+pub fn update_library(WorkSceneMsg, LibraryState) -> LibraryState
+
+pub fn update_motions(CoreSceneMsg, MotionsState) -> MotionsState
+
+pub fn update_music(CoreSceneMsg, MusicState) -> MusicState
+
+pub fn update_note(WorkSceneMsg, NoteState) -> NoteState
+
+pub fn update_notifications(WorkSceneMsg, NotificationsState) -> NotificationsState
+
+pub fn update_settings(WorkSceneMsg, SettingsState) -> SettingsState
+
+pub fn update_stats(WorkSceneMsg, StatsState) -> StatsState
+
+pub fn update_tasks(WorkSceneMsg, TasksState) -> TasksState
+
+pub fn update_workbench(@Ui.UpdateCtx[Unit, WorkbenchModel, WorkbenchMsg, @Ui.NoEnv], WorkbenchMsg) -> @Ui.UpdateStep[WorkbenchModel, WorkbenchMsg, @Ui.NoEnv]
+
+pub fn view_cafe(CafeState, (RichSceneMsg) -> Unit) -> @Ui.ViewNode[RichSceneMsg, @Ui.NoEnv]
+
+pub fn view_cards(CardsState, (CoreSceneMsg) -> Unit) -> @Ui.ViewNode[CoreSceneMsg, @Ui.NoEnv]
+
+pub fn view_gallery(GalleryState, (RichSceneMsg) -> Unit) -> @Ui.ViewNode[RichSceneMsg, @Ui.NoEnv]
+
+pub fn view_hero(HeroState, (CoreSceneMsg) -> Unit) -> @Ui.ViewNode[CoreSceneMsg, @Ui.NoEnv]
+
+pub fn view_im(ImState, (RichSceneMsg) -> Unit) -> @Ui.ViewNode[RichSceneMsg, @Ui.NoEnv]
+
+pub fn view_ipod_nano(IpodNanoState, (RichSceneMsg) -> Unit) -> @Ui.ViewNode[RichSceneMsg, @Ui.NoEnv]
+
+pub fn view_kit_scene(KitSceneState, (CoreSceneMsg) -> Unit) -> @Ui.ViewNode[CoreSceneMsg, @Ui.NoEnv]
+
+pub fn view_launcher(LauncherState, (CoreSceneMsg) -> Unit) -> @Ui.ViewNode[CoreSceneMsg, @Ui.NoEnv]
+
+pub fn view_library(LibraryState, (WorkSceneMsg) -> Unit) -> @Ui.ViewNode[WorkSceneMsg, @Ui.NoEnv]
+
+pub fn view_motions(MotionsState, (CoreSceneMsg) -> Unit) -> @Ui.ViewNode[CoreSceneMsg, @Ui.NoEnv]
+
+pub fn view_music(MusicState, (CoreSceneMsg) -> Unit) -> @Ui.ViewNode[CoreSceneMsg, @Ui.NoEnv]
+
+pub fn view_note(NoteState, (WorkSceneMsg) -> Unit) -> @Ui.ViewNode[WorkSceneMsg, @Ui.NoEnv]
+
+pub fn view_notifications(NotificationsState, (WorkSceneMsg) -> Unit) -> @Ui.ViewNode[WorkSceneMsg, @Ui.NoEnv]
+
+pub fn view_settings(SettingsState, (WorkSceneMsg) -> Unit) -> @Ui.ViewNode[WorkSceneMsg, @Ui.NoEnv]
+
+pub fn view_stats(StatsState, (WorkSceneMsg) -> Unit) -> @Ui.ViewNode[WorkSceneMsg, @Ui.NoEnv]
+
+pub fn view_tasks(TasksState, (WorkSceneMsg) -> Unit) -> @Ui.ViewNode[WorkSceneMsg, @Ui.NoEnv]
+
+pub fn view_workbench(WorkbenchModel, (WorkbenchMsg) -> Unit) -> @Ui.ViewNode[WorkbenchMsg, @Ui.NoEnv]
+
+pub fn workbench_comp() -> @Ui.UiComp[Unit, WorkbenchModel, WorkbenchMsg, @Ui.NoEnv]
+
+// Errors
+
+// Types and methods
+pub(all) struct CafeMenuItem {
+  id : String
+  name : String
+  cents : Int32
+}
+
+#derive(Eq)
+pub(all) enum CafePhase {
+  Menu
+  Placing
+  Confirmed
+}
+
+pub(all) struct CafeState {
+  menu : Array[CafeMenuItem]
+  qty : Array[Int32]
+  phase : CafePhase
+  table_no : Int32
+  orders_placed : Int32
+  receipt_no : Int32
+  eta_min : Int32
+}
+
+pub(all) struct CardsState {
+  open_idx : Int32
+}
+
+pub(all) enum CoreSceneMsg {
+  LauncherMove(Int32)
+  LauncherLaunch
+  HeroPress
+  HeroReset
+  CardToggle(Int32)
+  KitSetTab(Int32)
+  KitToggleDark
+  KitToggleSwitch
+  KitSetName(String)
+  KitPickMenu(String)
+  KitSelectThread(String)
+  KitSetDraft(String)
+  KitSendChat
+  MotionsPage(Int32)
+  MotionsTile(Int32)
+  MotionsStep
+  MusicTogglePlay
+  MusicSelectTrack(Int32)
+  MusicStepTrack(Int32)
+  MusicTick
+}
+
+pub(all) struct GalleryState {
+  page : Int32
+  selected_tile : Int32
+  inspecting : String?
+  shader_idx : Int32
+}
+
+pub(all) struct GameTitle {
+  title : String
+  genre : String
+  playtime : String
+  trophies : String
+  blurb : String
+  accent : UInt32
+  is_about : Bool
+}
+
+pub(all) struct HeroState {
+  count : Int32
+  hz : Int32
+  nodes : Int32
+  draws : Int32
+}
+
+pub(all) struct ImConvo {
+  id : String
+  name : String
+  initial : String
+  online : Bool
+  members : Array[String]
+  accent : UInt32
+  unread : Int32
+  typing : String?
+  draft : String
+  has_more : Bool
+  msgs : Array[ImMessage]
+}
+
+pub(all) struct ImMessage {
+  id : String
+  from : String
+  text : String
+  out : Bool
+  state : String
+  reaction : String
+}
+
+pub(all) struct ImState {
+  convos : Array[ImConvo]
+  active_id : String?
+  seq : Int32
+}
+
+pub(all) struct IpodNanoState {
+  screen : NanoScreen
+  history : Array[NanoScreen]
+  sel_main : Int32
+  sel_music : Int32
+  sel_songs : Int32
+  sel_cover : Int32
+  placeholder_title : String
+  tracks : Array[NanoTrack]
+  track_index : Int32
+  playing : Bool
+  position_ms : Int32
+  duration_ms : Int32
+}
+
+pub(all) struct KitMessage {
+  id : String
+  role : String
+  text : String
+  status : String
+}
+
+pub(all) struct KitSceneState {
+  tab : Int32
+  dark_mode : Bool
+  switch_on : Bool
+  field_name : String
+  picked_menu : String
+  active_thread : String
+  draft : String
+  next_id : Int32
+  threads : Array[KitThread]
+}
+
+pub(all) struct KitThread {
+  id : String
+  title : String
+  meta : String
+  messages : Array[KitMessage]
+}
+
+pub(all) struct LauncherAppItem {
+  output : String
+  id : String
+  title : String
+  accent : UInt32
+}
+
+pub(all) struct LauncherState {
+  apps : Array[LauncherAppItem]
+  selected : Int32
+  launched_output : String
+}
+
+#derive(Eq)
+pub(all) enum LibraryScreen {
+  Grid
+  Loading
+  Detail
+}
+
+pub(all) struct LibraryState {
+  games : Array[GameTitle]
+  screen : LibraryScreen
+  selected_idx : Int32
+  load_pct : Int32
+}
+
+pub(all) struct MotionsState {
+  page : Int32
+  selected_tile : Int32
+  frame_tick : Int32
+}
+
+pub(all) struct MusicState {
+  tracks : Array[MusicTrack]
+  track_idx : Int32
+  playing : Bool
+  position_frames : Int32
+}
+
+pub(all) struct MusicTrack {
+  title : String
+  artist : String
+  accent : UInt32
+}
+
+#derive(Eq)
+pub(all) enum NanoScreen {
+  Main
+  Music
+  Songs
+  CoverFlow
+  NowPlaying
+  Placeholder
+}
+
+pub(all) struct NanoTrack {
+  id : String
+  title : String
+  artist : String
+  album : String
+  duration_ms : Int32
+}
+
+pub(all) struct NoteState {
+  doc : String
+  editing : Bool
+  dark : Bool
+  needle : String
+  replacement : String
+  history : Array[String]
+  redo_stack : Array[String]
+  status : String
+}
+
+pub(all) struct NoticeItem {
+  id : String
+  title : String
+  message : String
+  time : String
+  tone : @UiKitBehaviors.Tone
+}
+
+pub(all) struct NotificationsState {
+  items : Array[NoticeItem]
+}
+
+pub(all) enum RichSceneMsg {
+  ImOpenConvo(String)
+  ImBackToList
+  ImSetDraft(String)
+  ImSend(Bool)
+  ImRetry(String)
+  ImToggleTyping
+  ImLoadOlder
+  ImReact(String, String)
+  CafeAddDrink(Int32)
+  CafeDecDrink(Int32)
+  CafeSelectTable(Int32)
+  CafePlaceOrder
+  CafeConfirmOrder
+  CafeResetOrder
+  GallerySetPage(Int32)
+  GallerySelectTile(Int32)
+  GalleryInspect(String?)
+  GallerySelectAndInspect(Int32, String)
+  GalleryCycleShader
+  NanoWheel(Int32)
+  NanoSelect
+  NanoBack
+  NanoPrev
+  NanoNext
+  NanoTogglePlay
+  NanoTick(Int32)
+  NanoOpenCoverFlow
+}
+
+#derive(Eq)
+pub(all) enum SceneCategory {
+  Overview
+  Foundation
+  Productivity
+  System
+  Messaging
+  Creative
+}
+
+pub(all) struct SceneEntry {
+  id : String
+  title : String
+  category : SceneCategory
+  summary : String
+  fit : SceneFit
+  width : Int32
+  height : Int32
+  source : String
+}
+
+#derive(Eq)
+pub(all) enum SceneFit {
+  Frame
+  Fill
+}
+
+pub(all) struct SettingsState {
+  sfx : Bool
+  vibration : Bool
+  brightness : Int32
+  theme_name : String
+}
+
+pub(all) struct StatsState {
+  tab : Int32
+  frame_n : Int32
+}
+
+pub(all) struct TasksState {
+  family : @StyleTheme.ThemeFamily
+  dark : Bool
+  todos : Array[TodoItem]
+  selected : Int32
+  draft_idx : Int32
+  next_id : Int32
+}
+
+pub(all) struct TodoItem {
+  id : Int32
+  title : String
+  done : Bool
+}
+
+pub(all) enum WorkSceneMsg {
+  LibraryOpen(Int32)
+  LibraryAdvanceLoad
+  LibraryBack
+  StatsSetTab(Int32)
+  StatsStepCount
+  NoteToggleEdit
+  NoteToggleTheme
+  NoteSetDoc(String)
+  NoteSetNeedle(String)
+  NoteSetReplacement(String)
+  NoteReplaceAll
+  NoteUndo
+  NoteRedo
+  TasksCycleFamily
+  TasksToggleMode
+  TasksToggleTodo(Int32)
+  TasksAddDraft
+  TasksClearDone
+  NotifDismiss(String)
+  NotifRestoreAll
+  SettingsToggleSfx
+  SettingsToggleVibration
+  SettingsCycleBrightness
+  SettingsPickTheme(String)
+}
+
+pub(all) struct WorkbenchModel {
+  route : WorkbenchRoute
+  filter : SceneCategory?
+  query : String
+  dark_mode : Bool
+  core_launcher : LauncherState
+  core_hero : HeroState
+  core_cards : CardsState
+  core_kit : KitSceneState
+  core_motions : MotionsState
+  core_music : MusicState
+  work_library : LibraryState
+  work_stats : StatsState
+  work_note : NoteState
+  work_tasks : TasksState
+  work_notifications : NotificationsState
+  work_settings : SettingsState
+  rich_im : ImState
+  rich_cafe : CafeState
+  rich_gallery : GalleryState
+  rich_nano : IpodNanoState
+}
+
+pub(all) enum WorkbenchMsg {
+  SelectAll
+  SelectCategory(SceneCategory)
+  SetQuery(String)
+  OpenScene(String)
+  BackToCatalog
+  StepNeighbor(Int32)
+  ToggleTheme
+  CoreMsg(CoreSceneMsg)
+  WorkMsg(WorkSceneMsg)
+  RichMsg(RichSceneMsg)
+}
+
+#derive(Eq)
+pub(all) enum WorkbenchRoute {
+  Catalog
+  Scene(String)
+}
+
+// Type aliases
+
+// Traits
